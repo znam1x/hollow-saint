@@ -1,0 +1,682 @@
+{
+  "meta": {
+    "tagline": "Rings, made to order",
+    "description": "HOLLOW SAINT is a fictional British ring brand: design your ring in 3D or choose a finished piece.",
+    "ogAlt": "HOLLOW SAINT: rings, made to order",
+    "pages": {
+      "home": {
+        "title": "Rings, made to order",
+        "description": "Design your ring in 3D or choose a finished piece. HOLLOW SAINT rings are made to order in the United Kingdom."
+      },
+      "catalog": {
+        "title": "Catalog",
+        "description": "Ready-made rings in silver and gold. Filter by shape, metal and stone, and see the price with VAT."
+      },
+      "productFallback": "A HOLLOW SAINT ring, made to order in the United Kingdom.",
+      "constructor": {
+        "title": "Ring constructor",
+        "description": "Design your own ring in 3D: choose the shape, metal, stones, finish and engraving, and see the price live."
+      },
+      "cart": {
+        "title": "Cart",
+        "description": "The rings you have chosen."
+      },
+      "about": {
+        "title": "About",
+        "description": "The story of HOLLOW SAINT, the principles of our hand work and the workshop."
+      },
+      "shipping": {
+        "title": "Shipping",
+        "description": "Making time, delivery options and prices, and free delivery from £250."
+      },
+      "returns": {
+        "title": "Returns",
+        "description": "Returns within 14 days for ready-made rings and the exception for custom rings."
+      },
+      "privacy": {
+        "title": "Privacy policy",
+        "description": "What data we store when you place an order, and why."
+      }
+    }
+  },
+  "a11y": {
+    "skipToContent": "Skip to content"
+  },
+  "nav": {
+    "label": "Main navigation",
+    "constructor": "Constructor",
+    "catalog": "Catalog",
+    "about": "About"
+  },
+  "header": {
+    "cta": "Create your ring",
+    "menuOpen": "Open menu",
+    "menuClose": "Close menu"
+  },
+  "language": {
+    "label": "Language",
+    "en": "English",
+    "ru": "Русский"
+  },
+  "cart": {
+    "label": "Cart, {count} items",
+    "title": "Cart",
+    "eyebrow": "Your selection",
+    "loading": "Loading the cart…",
+    "empty": "Your cart is empty.",
+    "emptyText": "Choose a ready-made ring or design your own.",
+    "emptyCta": "Go to the catalog",
+    "listLabel": "Cart items",
+    "customName": "Custom ring",
+    "customSummary": "{shape}, {metal}, {finish}",
+    "stones": "Stones: {count}",
+    "engraving": "Engraving: {text}",
+    "size": "UK size {size}",
+    "each": "{price} each",
+    "quantityGroup": "Quantity of {name}",
+    "decrease": "Decrease quantity of {name}",
+    "increase": "Increase quantity of {name}",
+    "remove": "Remove",
+    "removeLabel": "Remove {name} from the cart",
+    "clear": "Clear cart",
+    "summary": "Order summary",
+    "pieces": "Pieces",
+    "sum": "Sum",
+    "vat": "Including VAT (20%)",
+    "total": "Total",
+    "noDelivery": "Delivery is not included.",
+    "checkout": "Go to checkout",
+    "add": "Add to cart",
+    "added": "Added to the cart.",
+    "addedMerged": "This ring was already in the cart: quantity increased.",
+    "viewCart": "View cart",
+    "maxQuantity": "You can order up to {max} pieces of one ring.",
+    "maxLines": "The cart holds up to {max} different rings. Remove one to add another.",
+    "priceChanged": "The price of {name} has changed: it was {old}, now {now}.",
+    "unavailable": "{name} is no longer available. Remove it to continue.",
+    "unknownProduct": "Ready-made ring",
+    "displayOnly": "Prices are shown for information. The server recalculates them at checkout."
+  },
+  "footer": {
+    "brandNote": "Rings made to order in the United Kingdom.",
+    "shop": {
+      "title": "Shop"
+    },
+    "information": {
+      "title": "Information"
+    },
+    "contact": {
+      "title": "Contact",
+      "city": "London, United Kingdom"
+    },
+    "shipping": "Shipping",
+    "returns": "Returns",
+    "privacy": "Privacy",
+    "copyright": "© {year} {brand}. All rights reserved.",
+    "vat": "Prices include {percent}% VAT"
+  },
+  "pages": {
+    "home": {
+      "hero": {
+        "title": "Rings cut to a single idea",
+        "text": "Design your ring in 3D or choose a finished piece. Every ring is made to order.",
+        "cta": "Create your ring",
+        "catalog": "View catalog"
+      },
+      "process": {
+        "eyebrow": "Process",
+        "title": "From sketch to your hand",
+        "design": {
+          "title": "Design",
+          "text": "Choose the form, metal, stone and size."
+        },
+        "craft": {
+          "title": "Craft",
+          "text": "Each ring is cast, finished and checked by hand in our workshop in the United Kingdom."
+        },
+        "deliver": {
+          "title": "Deliver",
+          "text": "Your ring ships insured, in a plain box, with a certificate for the metal."
+        }
+      },
+      "featured": {
+        "eyebrow": "Featured pieces",
+        "title": "Four rings to begin with",
+        "viewAll": "All rings",
+        "items": {
+          "meridianBand": "Meridian Band",
+          "regentSignet": "Regent Signet",
+          "offsetHalo": "Offset Halo",
+          "moltenEdge": "Molten Edge"
+        }
+      }
+    },
+    "about": {
+      "eyebrow": "The brand",
+      "title": "About HOLLOW SAINT",
+      "story": {
+        "title": "A house built on restraint",
+        "p1": "HOLLOW SAINT began with a single question: what is left of a ring when everything unnecessary is taken away? The answer is a line, a surface and the weight of good metal.",
+        "p2": "We design rings with a dark, quiet character. Molten edges, offset stones and plain bands share one idea: the form should look as if it was always meant to be that way.",
+        "p3": "Every piece is made to order in the United Kingdom, so nothing waits on a shelf. You can design your own ring in 3D or choose one of our finished pieces."
+      },
+      "principles": {
+        "eyebrow": "Principles of hand work",
+        "title": "Three rules we do not bend",
+        "one": {
+          "title": "Made one at a time",
+          "text": "A ring is cast, filed and polished as a single piece of work, never as part of a batch."
+        },
+        "two": {
+          "title": "Metal that is honest",
+          "text": "Silver and gold are hallmarked and certified. We say exactly what a ring is made of."
+        },
+        "three": {
+          "title": "Checked by hand",
+          "text": "Each ring is measured, inspected under light and signed off by the person who made it."
+        }
+      },
+      "workshop": {
+        "eyebrow": "Workshop",
+        "title": "A small bench in London",
+        "text": "Our workshop is a single room with a bench, a kiln and a good lamp. There is no showroom and no stock: rings are made when they are ordered. HOLLOW SAINT is a fictional brand created for a portfolio, so the workshop is described here rather than shown."
+      }
+    },
+    "shipping": {
+      "title": "Shipping",
+      "intro": "Every ring is made to order and sent insured within the United Kingdom.",
+      "sections": {
+        "making": {
+          "title": "Making time",
+          "text": "A ring is made after you order it. Allow {makingDays} working days for making and finishing before it leaves the workshop."
+        },
+        "methods": {
+          "title": "Delivery options",
+          "text": "Standard delivery costs {standardPrice} and takes {standardDays} working days. Express delivery costs {expressPrice} and takes {expressDays} working days. Prices include VAT."
+        },
+        "free": {
+          "title": "Free delivery",
+          "text": "Standard delivery is free when the rings in your order cost {threshold} or more. Express delivery is never free."
+        },
+        "area": {
+          "title": "Where we deliver",
+          "text": "We deliver to addresses in the United Kingdom only. We do not ship abroad at the moment."
+        },
+        "tracking": {
+          "title": "Tracking and insurance",
+          "text": "Every parcel is insured for its full value and needs a signature on delivery. You can follow the order on its status page; the link is shown after you place the order."
+        },
+        "address": {
+          "title": "Delivery address",
+          "text": "Please check the address before you confirm. If a parcel is returned because the address was wrong, we will contact you to arrange a second delivery."
+        }
+      }
+    },
+    "returns": {
+      "title": "Returns",
+      "intro": "Ready-made rings can be returned within 14 days. Rings made to your own design cannot, unless they are faulty.",
+      "sections": {
+        "window": {
+          "title": "14 days to change your mind",
+          "text": "You can return a ready-made ring within 14 days of receiving it. Tell us by email before you send it back."
+        },
+        "condition": {
+          "title": "Condition of the ring",
+          "text": "The ring must be unworn, unmarked and in its original box with its certificate."
+        },
+        "custom": {
+          "title": "Custom rings",
+          "text": "A ring designed in the constructor is made specially for you, so it cannot be returned or exchanged. The only exception is a ring that arrives faulty or different from the design you ordered."
+        },
+        "how": {
+          "title": "How to return",
+          "text": "Email {email} with your order number. We reply with the return address and instructions. Please send the ring insured and tracked."
+        },
+        "refund": {
+          "title": "Refunds",
+          "text": "We refund the price of the ring within 14 days after we receive it, to the way you paid. Original delivery costs are refunded for ready-made rings. In this demo shop no real payment is taken, so no money moves."
+        },
+        "faulty": {
+          "title": "Faulty rings",
+          "text": "If a ring is faulty, contact us at once. We will repair, replace or refund it, and we pay for the return."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy policy",
+      "intro": "We keep only what is needed to make and deliver your order. This page lists exactly what that is.",
+      "sections": {
+        "who": {
+          "title": "Who we are",
+          "text": "HOLLOW SAINT is a fictional brand and this is a portfolio demonstration. For any question about your data write to {email}."
+        },
+        "data": {
+          "title": "What we store",
+          "text": "When you place an order we store your name, email address, delivery address, the contents of the order (including the design of any custom ring), its price, and the history of its status."
+        },
+        "purpose": {
+          "title": "Why we store it",
+          "text": "To make and deliver the order, and to show you its status page. We do not use your data for advertising and we do not send marketing messages."
+        },
+        "payments": {
+          "title": "Payments",
+          "text": "Payment in this shop is simulated. The card form is checked in your browser only: card numbers are never sent to us, stored or logged. Please do not enter a real card."
+        },
+        "browser": {
+          "title": "Your browser",
+          "text": "Your cart and the ring you are designing are kept in your own browser and are not sent to us until you place an order. The public site sets no tracking cookies and uses no analytics."
+        },
+        "sharing": {
+          "title": "Sharing",
+          "text": "We do not sell your data and do not pass it to other companies."
+        },
+        "retention": {
+          "title": "How long we keep it",
+          "text": "We keep an order only as long as it is needed to make, deliver and support it. Demo orders can be deleted on request."
+        },
+        "rights": {
+          "title": "Your rights",
+          "text": "You can ask to see, correct or delete the data we hold about you. Write to {email} and we will answer within 30 days."
+        }
+      }
+    }
+  },
+  "notFound": {
+    "title": "Page not found",
+    "text": "This page does not exist or has been moved.",
+    "back": "Back to the start"
+  },
+  "error": {
+    "title": "Something went wrong",
+    "text": "An unexpected error occurred. You can try again.",
+    "retry": "Try again"
+  },
+  "styleguide": {
+    "badge": "Dev only",
+    "title": "Styleguide",
+    "intro": "Design tokens and base components in one place, for visual checks.",
+    "colors": "Colors",
+    "typography": "Typography",
+    "specimenLatin": "Rings cut to a single idea",
+    "specimenCyrillic": "Кольца, выверенные до одной идеи",
+    "sampleBody": "Body text in Inter Tight. Cold near-black, silver details, one deep oxblood accent.",
+    "sampleMuted": "Muted text for secondary information.",
+    "sampleMono": "Mono label",
+    "buttons": "Buttons",
+    "primary": "Primary",
+    "primarySmall": "Primary small",
+    "ghost": "Ghost",
+    "linkAsButton": "Link styled as button",
+    "links": "Links",
+    "linkSample": "Link style",
+    "inputs": "Inputs",
+    "inputLabel": "Email",
+    "inputHint": "We only use it for your order.",
+    "inputError": "Enter a valid email address.",
+    "badgesPrices": "Badge and price",
+    "hairlines": "Hairlines",
+    "hairlineNote": "Flat surfaces separated by 1px lines. No shadows, no gradients, no rounded corners.",
+    "motion": "Motion",
+    "motionNote": "Fade and a 14px shift, 400ms. Turned off with prefers-reduced-motion."
+  },
+  "configurator": {
+    "title": "Ring constructor",
+    "loading": "Loading 3D",
+    "turntable": "Turntable",
+    "fallback": {
+      "title": "The 3D view is unavailable",
+      "text": "Your browser could not start WebGL, or the scene stopped working. The rest of the site still works.",
+      "cta": "Browse catalog"
+    },
+    "viewportLabel": "3D preview of your ring",
+    "description": "Ring: {shape} shape, {metal}{stones}",
+    "reset": "Reset",
+    "symmetric": "Symmetric",
+    "asymmetric": "Asymmetric",
+    "panelLabel": "Ring settings",
+    "sections": {
+      "shape": "Shape",
+      "form": "Form",
+      "metal": "Metal",
+      "stone": "Stones",
+      "finish": "Finish",
+      "engraving": "Engraving",
+      "size": "Size"
+    },
+    "shapes": {
+      "band": "Band",
+      "facet": "Facet",
+      "hammer": "Hammer",
+      "barrel": "Barrel",
+      "offset": "Offset",
+      "cluster": "Cluster",
+      "crown": "Crown",
+      "molten": "Molten"
+    },
+    "metals": {
+      "silver": "Silver",
+      "yellow_gold": "Yellow gold",
+      "rose_gold": "Rose gold",
+      "white_gold": "White gold",
+      "black_rhodium": "Black rhodium"
+    },
+    "stones": {
+      "black": "Black",
+      "red": "Red",
+      "white": "White",
+      "amethyst": "Amethyst",
+      "citrine": "Citrine",
+      "garnet": "Garnet"
+    },
+    "form": {
+      "thickness": "Thickness",
+      "width": "Width",
+      "melt": "Melt",
+      "bend": "Bend",
+      "asymmetry": "Asymmetry",
+      "twist": "Twist"
+    },
+    "valueText": "{value} percent",
+    "cuts": {
+      "round": "Round",
+      "cabochon": "Cabochon"
+    },
+    "stoneType": "Stone",
+    "cut": "Cut",
+    "stoneSize": "Size",
+    "sizeValue": "{mm} mm",
+    "addStone": "Add stone",
+    "removeStone": "Remove",
+    "emptySlot": "Empty slot",
+    "slotLabel": "Slot {n}",
+    "noSeat": "This shape has no seat for this slot, so the stone is hidden.",
+    "stonesSuffix": ", {count, plural, one {# stone} other {# stones}}",
+    "finishes": {
+      "polished": "Polished",
+      "matte": "Matte",
+      "patina": "Patina"
+    },
+    "finishNotes": {
+      "polished": "Mirror gloss",
+      "matte": "Soft, no reflections",
+      "patina": "Dark hollows, light ridges"
+    },
+    "engraving": {
+      "label": "Engraving text",
+      "hint": "Up to 15 characters: Latin or Cyrillic letters, digits, space, hyphen, apostrophe. Engraved on the inner side.",
+      "counter": "{count} of {max} characters",
+      "tooLong": "Too long: {max} characters at most.",
+      "badChars": "Not allowed: {chars}. Use letters, digits, space, hyphen or apostrophe."
+    },
+    "ukSize": {
+      "label": "UK ring size",
+      "option": "{size} · {mm} mm",
+      "hint": "Inner diameter {mm} mm."
+    },
+    "price": {
+      "label": "Price",
+      "total": "Total",
+      "vat": "including VAT {vat}"
+    },
+    "share": {
+      "copyLink": "Copy link",
+      "copied": "Link copied",
+      "copyFailed": "Could not copy. Copy the address from the browser bar.",
+      "saveImage": "Save image",
+      "saved": "Image saved",
+      "saveFailed": "Could not save the image."
+    },
+    "linkInvalid": "This link could not be read, so the default ring is shown.",
+    "togglePanel": "Show or hide: {section}"
+  },
+  "catalog": {
+    "eyebrow": "Ready-made rings",
+    "title": "Catalog",
+    "intro": "Rings from the studio. Each one can be opened in the constructor and changed.",
+    "filters": {
+      "label": "Filters",
+      "type": "Type",
+      "typeAll": "All",
+      "typeSymmetric": "Symmetric",
+      "typeAsymmetric": "Asymmetric",
+      "metal": "Metal",
+      "metalAll": "All metals",
+      "minPrice": "Price from, £",
+      "maxPrice": "Price to, £",
+      "sort": "Sort",
+      "sortAsc": "Price: low to high",
+      "sortDesc": "Price: high to low",
+      "apply": "Apply",
+      "reset": "Reset"
+    },
+    "shown": "Rings shown: {count}",
+    "listLabel": "Rings",
+    "empty": "No rings match these filters.",
+    "emptyReset": "Show all rings",
+    "price": "{price} incl. VAT",
+    "thumbMissing": "Photo coming soon",
+    "create": "Create your ring",
+    "createText": "Not what you are looking for? Design your own ring in 3D."
+  },
+  "product": {
+    "eyebrow": "Ring",
+    "back": "Back to the catalog",
+    "price": "{price}",
+    "priceVat": "Including VAT {vat}",
+    "size": "UK size",
+    "sizeOption": "{size} ({mm} mm)",
+    "quantity": "Quantity",
+    "decrease": "Decrease quantity",
+    "increase": "Increase quantity",
+    "customise": "Customise in the constructor",
+    "viewportLabel": "3D view of {name}",
+    "loading": "Loading the 3D view…",
+    "noWebgl": "The 3D view is not available on this device.",
+    "metal": "Metal",
+    "finish": "Finish",
+    "shape": "Shape"
+  },
+  "checkout": {
+    "eyebrow": "Checkout",
+    "title": "Checkout",
+    "loading": "Loading…",
+    "emptyTitle": "Your cart is empty.",
+    "emptyText": "Add a ring to the cart to place an order.",
+    "emptyCta": "Go to the catalog",
+    "sectionContact": "Contact and address",
+    "sectionDelivery": "Delivery",
+    "name": "Full name",
+    "email": "Email",
+    "line1": "Address line 1",
+    "line2": "Address line 2",
+    "optional": "Optional",
+    "city": "Town or city",
+    "postcode": "Postcode",
+    "postcodeHint": "For example SW1A 1AA",
+    "country": "Country",
+    "countryValue": "United Kingdom",
+    "countryNote": "We deliver within the United Kingdom only.",
+    "methods": {
+      "standard": "Standard",
+      "express": "Express"
+    },
+    "days": "{min}–{max} working days",
+    "free": "Free",
+    "freeNote": "Standard delivery is free for orders from {amount}.",
+    "consent": "I agree to the <returns>returns policy</returns> and the <privacy>privacy policy</privacy>.",
+    "summary": "Order summary",
+    "items": "Items",
+    "shipping": "Delivery",
+    "vat": "Including VAT (20%)",
+    "total": "Total",
+    "pricesConfirmed": "The final prices are confirmed on the next step.",
+    "continue": "Continue to payment",
+    "backToCart": "Back to the cart",
+    "errorSummary": "{count, plural, one {# field needs your attention.} other {# fields need your attention.}}",
+    "errors": {
+      "required": "This field is required.",
+      "name_short": "Enter your full name (at least 2 characters).",
+      "name_long": "The name is too long (up to 80 characters).",
+      "name_chars": "Use letters, spaces, dots, hyphens and apostrophes only.",
+      "email_invalid": "Enter a valid email address, for example name@example.com.",
+      "email_long": "The email address is too long.",
+      "line_long": "This line is too long (up to 100 characters).",
+      "line_chars": "Use letters, numbers and common punctuation only.",
+      "city_long": "The town or city name is too long (up to 60 characters).",
+      "city_chars": "Use letters, spaces, dots, hyphens and apostrophes only.",
+      "postcode_invalid": "Enter a valid UK postcode, for example SW1A 1AA.",
+      "shipping_invalid": "Choose a delivery method.",
+      "consent_required": "You need to agree to continue."
+    }
+  },
+  "payment": {
+    "eyebrow": "Payment",
+    "title": "Confirm your order",
+    "loading": "Loading…",
+    "demoNotice": "This is a demonstration. No payment is taken.",
+    "noCardNote": "Use the test card 4242 4242 4242 4242, any future expiry date and any three digits. The card details stay in your browser: they are not sent anywhere or stored. Please do not enter a real card.",
+    "deliverTo": "Deliver to",
+    "edit": "Change details",
+    "back": "Back to delivery details",
+    "quoting": "Checking the current prices…",
+    "changedTitle": "The prices have changed.",
+    "changedText": "The total is now {now} (it was {old}). Accept the new total to continue.",
+    "changedTextNoOld": "The total is now {now}. Accept it to continue.",
+    "accept": "Accept {amount}",
+    "unavailable": "A ring in your cart is no longer available. Remove it from the cart to continue.",
+    "toCart": "Go to the cart",
+    "noDraftTitle": "We need your delivery details first.",
+    "noDraftText": "Fill in the contact and address step, then come back here.",
+    "toCheckout": "Go to the details",
+    "confirm": "Confirm payment (simulation)",
+    "confirming": "Placing your order…",
+    "errors": {
+      "server_error": "Something went wrong and the order was not placed. Your cart is unchanged: please try again.",
+      "invalid_input": "Some details were not accepted. Please check them on the previous step.",
+      "quote_failed": "We could not check the prices. Please try again in a moment."
+    },
+    "card": {
+      "title": "Card details",
+      "number": "Card number",
+      "numberHint": "Test card: 4242 4242 4242 4242",
+      "holder": "Name on card",
+      "expiry": "Expiry date",
+      "expiryPlaceholder": "MM/YY",
+      "cvc": "Security code",
+      "errors": {
+        "holder": "Enter the name as it appears on the card.",
+        "number": "Enter a valid card number.",
+        "expiry": "Enter the expiry date as MM/YY.",
+        "expired": "This card has expired.",
+        "cvc": "Enter the 3 or 4 digit security code."
+      }
+    }
+  },
+  "order": {
+    "metaTitle": "Your order",
+    "eyebrow": "Order",
+    "title": "Your order",
+    "placedOn": "Placed on {date}",
+    "demoNote": "This is a demonstration order. No payment was taken.",
+    "statusTitle": "Status",
+    "stepsLabel": "Order progress",
+    "stepCurrent": "Current step",
+    "stepDone": "Done",
+    "stepTodo": "Not yet",
+    "cancelledText": "This order was cancelled.",
+    "status": {
+      "pending": "Awaiting payment",
+      "paid": "Paid",
+      "paid_simulated": "Order placed",
+      "processing": "In production",
+      "shipped": "Shipped",
+      "delivered": "Delivered",
+      "cancelled": "Cancelled",
+      "unknown": "Status unavailable"
+    },
+    "steps": {
+      "placed": "Order placed",
+      "processing": "In production",
+      "shipped": "Shipped",
+      "delivered": "Delivered"
+    },
+    "stepText": {
+      "placed": "We have your order.",
+      "processing": "Your ring is being made.",
+      "shipped": "On its way to you.",
+      "delivered": "Delivered to your address."
+    },
+    "itemsTitle": "Items",
+    "sizeAndQuantity": "UK size {size} · Quantity {quantity}",
+    "stones": "Stones: {list}",
+    "noStones": "No stones",
+    "continueShopping": "Continue shopping"
+  },
+  "admin": {
+    "metaTitle": "Admin",
+    "signOut": "Sign out",
+    "login": {
+      "title": "Sign in",
+      "password": "Password",
+      "submit": "Sign in",
+      "wrongPassword": "Incorrect password.",
+      "tooMany": "Try again later.",
+      "invalid": "Enter the password.",
+      "forbidden": "This request was refused."
+    },
+    "orders": {
+      "title": "Orders",
+      "caption": "Orders, newest first",
+      "publicId": "Order",
+      "date": "Date",
+      "email": "Email",
+      "total": "Total",
+      "status": "Status",
+      "filterStatus": "Status",
+      "allStatuses": "All statuses",
+      "search": "Search",
+      "searchHint": "Order number or the start of an email",
+      "apply": "Apply",
+      "reset": "Reset",
+      "empty": "No orders match.",
+      "count": "{count, plural, one {# order} other {# orders}}",
+      "pageOf": "Page {page} of {pages}",
+      "prev": "Previous",
+      "next": "Next",
+      "pagination": "Pages",
+      "open": "Open order {id}",
+      "back": "All orders"
+    },
+    "detail": {
+      "metaTitle": "Order",
+      "contacts": "Contact",
+      "name": "Name",
+      "email": "Email",
+      "address": "Delivery address",
+      "delivery": "Delivery",
+      "items": "Items",
+      "size": "Size {size}",
+      "quantity": "Qty {quantity}",
+      "totals": "Totals",
+      "history": "Status history",
+      "placed": "Order placed",
+      "changedTo": "{from} → {to}",
+      "changeStatus": "Change status",
+      "newStatus": "New status",
+      "submit": "Save status",
+      "none": "No further changes are possible.",
+      "ok": "Status updated.",
+      "forbidden": "Access denied. Sign in again.",
+      "invalidInput": "The request was not valid.",
+      "notFound": "Order not found.",
+      "invalidTransition": "This change is not allowed.",
+      "conflict": "The order was changed meanwhile. Reload the page."
+    }
+  },
+  "globalError": {
+    "title": "Something went wrong",
+    "text": "The page could not be shown. You can try again or go back to the start.",
+    "retry": "Try again",
+    "home": "Back to the start"
+  }
+}

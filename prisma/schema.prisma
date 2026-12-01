@@ -1,0 +1,86 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Product {
+  id               String      @id @default(cuid())
+  slug             String      @unique
+  nameEn           String
+  nameRu           String
+  descriptionEn    String
+  descriptionRu    String
+  basePricePence   Int
+  // JSON string, validated with ringConfigSchema (src/lib/schemas/ring-config.ts)
+  config           String
+  createdAt        DateTime    @default(now())
+  updatedAt        DateTime    @updatedAt
+  orderItems       OrderItem[]
+}
+
+model Order {
+  id         String      @id @default(cuid())
+  publicId   String      @unique
+  email      String
+  name       String
+  // one of ORDER_STATUSES in src/lib/constants.ts (SQLite has no enums)
+  status     String      @default("pending")
+  // What the buyer pays: items + shipping, VAT included (the VAT part is derived, not stored).
+  totalPence Int
+  // Stage 6. Defaults only keep rows created before stage 6 valid; new orders always set every field.
+  subtotalPence  Int      @default(0)
+  shippingPence  Int      @default(0)
+  // one of SHIPPING_METHOD_IDS in src/lib/constants.ts
+  shippingMethod String   @default("standard")
+  // Delivery address in separate columns (easy to search and show in the admin area, no JSON to parse).
+  addressLine1   String   @default("")
+  addressLine2   String   @default("")
+  city           String   @default("")
+  postcode       String   @default("")
+  country        String   @default("United Kingdom")
+  // Random key made by the browser for one checkout attempt: the same key never creates a second order.
+  idempotencyKey String?  @unique
+  createdAt  DateTime    @default(now())
+  items      OrderItem[]
+  // Stage 7: every status change made in the admin area.
+  events     StatusEvent[]
+
+  @@index([createdAt])
+  @@index([email])
+}
+
+/** One status change of one order (written by the admin area, never by the public site). */
+model StatusEvent {
+  id        String   @id @default(cuid())
+  orderId   String
+  order     Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  // Values of ORDER_STATUSES at the time of the change.
+  from      String
+  to        String
+  createdAt DateTime @default(now())
+
+  @@index([orderId])
+}
+
+model OrderItem {
+  id             String   @id @default(cuid())
+  orderId        String
+  order          Order    @relation(fields: [orderId], references: [id], onDelete: Cascade)
+  productId      String?
+  product        Product? @relation(fields: [productId], references: [id], onDelete: SetNull)
+  // JSON string snapshot of the RingConfig at purchase time
+  configSnapshot String
+  // Stage 6: UK size and the product name at purchase time (null for rings from the constructor).
+  size           String   @default("M")
+  nameEn         String?
+  nameRu         String?
+  quantity       Int      @default(1)
+  unitPricePence Int
+
+  @@index([orderId])
+  @@index([productId])
+}

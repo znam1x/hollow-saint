@@ -1,0 +1,273 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg: #0b0f12;
+  --color-surface: #11171b;
+  --color-surface-raised: #161d22;
+  --color-hairline: #222a30;
+  --color-text: #e8eaec;
+  --color-muted: #8b949b;
+  --color-silver: #c9ced3;
+  /* Oxblood is a micro accent only: thin lines, active and hover states, small fills.
+     Contrast on bg is below 4.5:1, so never use it for text. */
+  --color-accent: #7a1220;
+  --color-accent-hover: #8f1a2b;
+}
+
+@theme inline {
+  --font-serif: var(--font-playfair), Georgia, serif;
+  --font-sans: var(--font-inter-tight), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: var(--color-hairline);
+  }
+
+  html {
+    background-color: var(--color-bg);
+    color-scheme: dark;
+  }
+
+  body {
+    @apply bg-bg font-sans text-text antialiased;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-silver);
+    outline-offset: 3px;
+  }
+
+  ::selection {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+  }
+
+  /* Thin, flat scrollbars: a hairline thumb on the page background, no rounding (like the rest of the site). */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: #343e45 transparent;
+  }
+
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: #343e45;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--color-muted);
+  }
+
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}
+
+/* Page transition: the content of a new page fades in (src/app/[locale]/template.tsx). Opacity only. */
+@keyframes page-enter {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.page-enter {
+  animation: page-enter 250ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .page-enter {
+    animation: none;
+  }
+}
+
+/* Range sliders of the ring constructor: a hairline track and a small square thumb. */
+.ring-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 1.25rem;
+  background: transparent;
+  cursor: pointer;
+}
+.ring-slider::-webkit-slider-runnable-track {
+  height: 1px;
+  background: var(--color-hairline);
+}
+.ring-slider::-moz-range-track {
+  height: 1px;
+  background: var(--color-hairline);
+}
+.ring-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 0.875rem;
+  height: 0.875rem;
+  margin-top: -0.4rem;
+  background: var(--color-text);
+  border: 0;
+  border-radius: 0;
+}
+.ring-slider::-moz-range-thumb {
+  width: 0.875rem;
+  height: 0.875rem;
+  background: var(--color-text);
+  border: 0;
+  border-radius: 0;
+}
+.ring-slider:hover::-webkit-slider-thumb,
+.ring-slider:focus-visible::-webkit-slider-thumb {
+  background: var(--color-accent);
+}
+.ring-slider:hover::-moz-range-thumb,
+.ring-slider:focus-visible::-moz-range-thumb {
+  background: var(--color-accent);
+}
+
+/* Home hero: the ring floats over a soft red glow. */
+.hero-glow {
+  background: radial-gradient(circle at 50% 50%, rgb(122 18 32 / 0.55) 0%, rgb(122 18 32 / 0.18) 45%, transparent 70%);
+  filter: blur(24px);
+  animation: hero-pulse 7s ease-in-out infinite;
+}
+.hero-ring {
+  transform: translate(-50%, -50%) rotate(-18deg);
+  filter: drop-shadow(0 28px 36px rgb(0 0 0 / 0.55));
+  animation: hero-float 8s ease-in-out infinite;
+}
+@keyframes hero-pulse {
+  0%,
+  100% {
+    opacity: 0.75;
+    transform: scale(0.96);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.04);
+  }
+}
+@keyframes hero-float {
+  0%,
+  100% {
+    transform: translate(-50%, -50%) rotate(-18deg);
+  }
+  50% {
+    transform: translate(-50%, calc(-50% - 10px)) rotate(-15deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-glow,
+  .hero-ring {
+    animation: none;
+  }
+}
+
+/* Dropdowns. Where the browser supports it (Chromium 135+) the open list is styled as a flat panel in the
+   site's own look; the text and the arrow sit at the same distance from the edges of the field.
+   Elsewhere the closed field gets the same arrow and the list stays the browser's own, in dark colours. */
+select {
+  cursor: pointer;
+  color-scheme: dark;
+}
+select option {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+}
+@supports (appearance: base-select) {
+  select,
+  select::picker(select) {
+    appearance: base-select;
+  }
+  select {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    transition: border-color 200ms;
+  }
+  select:hover,
+  select:open {
+    border-color: var(--color-accent-hover);
+  }
+  select::picker-icon {
+    content: "";
+    flex: none;
+    width: 0.4rem;
+    height: 0.4rem;
+    border-right: 1.5px solid var(--color-muted);
+    border-bottom: 1.5px solid var(--color-muted);
+    rotate: 45deg;
+    translate: 0 -0.12rem;
+    transition: rotate 200ms, translate 200ms, border-color 200ms;
+  }
+  select:hover::picker-icon,
+  select:open::picker-icon {
+    border-color: var(--color-text);
+  }
+  select:open::picker-icon {
+    rotate: 225deg;
+    translate: 0 0.12rem;
+  }
+  select::picker(select) {
+    margin-top: 4px;
+    padding: 0;
+    border: 1px solid var(--color-hairline);
+    border-radius: 0;
+    background: var(--color-surface);
+    box-shadow: 0 18px 40px rgb(0 0 0 / 0.55);
+    max-height: min(22rem, 60vh);
+  }
+  select option {
+    display: flex;
+    align-items: center;
+    padding: 0.7rem 0.75rem;
+    font-size: 0.875rem;
+    border-bottom: 1px solid var(--color-hairline);
+    transition: background-color 120ms;
+  }
+  select option:last-child {
+    border-bottom: 0;
+  }
+  select option:hover,
+  select option:focus-visible {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+    outline: none;
+  }
+  select option:checked {
+    background-color: var(--color-accent);
+    color: var(--color-text);
+  }
+  select option::checkmark {
+    display: none;
+  }
+}
+@supports not (appearance: base-select) {
+  select {
+    appearance: none;
+    padding-right: 2.25rem;
+    background-repeat: no-repeat;
+    background-position: right 0.75rem center;
+    background-size: 0.7rem;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 6' fill='none' stroke='%238b949b' stroke-width='1.5'%3E%3Cpath d='M1 1l4 4 4-4'/%3E%3C/svg%3E");
+  }
+}
+
+/* Reduced motion: no transitions on dropdowns. */
+@media (prefers-reduced-motion: reduce) {
+  select,
+  select::picker-icon,
+  select option {
+    transition: none;
+  }
+}
